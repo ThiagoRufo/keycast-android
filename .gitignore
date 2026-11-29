@@ -1,0 +1,30 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache e artefatos Python / testes
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Binários baixados automaticamente pelo setup.bat / ensure_binaries()
+bin/
+
+# Configurações e perfis locais do usuário
+config.json
+game_profiles.json
+
+# Logs e arquivos temporários do sistema / IDEs
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
